@@ -143,7 +143,7 @@ Press **F5** to build and run the project.
 
 **Department of Computer Science**
 
-**University of Engineering & Technology (UET), Lahore – Faisalabad Campus**
+**University of Engineering & Technology (UET), Lahore **
 
 ---
 
