@@ -1,6 +1,6 @@
 # 🎮 Quantum Merge 2048
 
-A fully functional **2048-style sliding puzzle game** developed in **C++** using **SDL2** for graphics and audio. This project was developed as part of the **Data Structures & Algorithms (CSC-200L)** course at the **Department of Computer Science, University of Engineering & Technology (UET), Lahore – Faisalabad Campus**.
+A fully functional **2048-style sliding puzzle game** developed in **C++** using **SDL2** for graphics and audio. This project was developed as part of the **Data Structures & Algorithms (CSC-200L)** course at the **Department of Computer Science, University of Engineering & Technology (UET), Lahore **.
 
 ---
 
